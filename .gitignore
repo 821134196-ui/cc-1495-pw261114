@@ -32,3 +32,6 @@ test-results/
 *.sqlite3-shm
 *.sqlite3-journal
 !*.traineddata.gz
+
+# 本项目演示/测试运行产物（可由 demo.py 重新生成）
+.demo-run/
